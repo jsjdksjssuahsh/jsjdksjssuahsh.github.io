@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.jsjdksjssuahsh.kingdomjump",
+        "sha256_cert_fingerprints": ["5A:46:73:F1:A7:E0:97:3B:D6:59:93:4E:02:75:DD:3F:4F:AD:35:9D:FD:70:FD:05:D1:02:5D:FE:B0:98:AD:BE"]
+      }
+    }]
